@@ -19,12 +19,12 @@ class MovieListFragment : Fragment() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        myMovieArray.add(Movie("PlaceHolder", "Endgame", "⭐7.2/10", "Timmy"))
-        myMovieArray.add(Movie("PlaceHolder", "Movie 2", "⭐2/10", "Tommy"))
-        myMovieArray.add(Movie("PlaceHolder", "Movie 3", "⭐5.1/10", "Tanny"))
-        myMovieArray.add(Movie("PlaceHolder", "Movie 4", "⭐9.2/10", "Tinny"))
-        myMovieArray.add(Movie("PlaceHolder", "Movie 5", "⭐6.4/10", "Twooy"))
-        myMovieArray.add(Movie("PlaceHolder", "Movie 6", "⭐8/10", "Ticky"))
+        myMovieArray.add(Movie(R.drawable.futuresands, "FutureSands", "⭐7.2/10", "Timmy"))
+        myMovieArray.add(Movie(R.drawable.galacticendgame, "GalacticEndgame", "⭐2/10", "Tommy"))
+        myMovieArray.add(Movie(R.drawable.mechrebellion, "MechRebellion", "⭐5.1/10", "Tanny"))
+        myMovieArray.add(Movie(R.drawable.nosferatu, "Nosferatu", "⭐9.2/10", "Tinny"))
+        myMovieArray.add(Movie(R.drawable.pandorarising, "PandoraRising", "⭐6.4/10", "TickyTacky"))
+        myMovieArray.add(Movie(R.drawable.whisperingshadows, "WhisperingShadows", "⭐8/10", "Ticky"))
 
     }
 

@@ -5,6 +5,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
+import android.widget.ImageView
 import androidx.recyclerview.widget.RecyclerView
 
 class MovieAdapter(var movies: List<Movie>) : RecyclerView.Adapter<MovieAdapter.ViewHolder>() {
@@ -34,12 +35,12 @@ class MovieAdapter(var movies: List<Movie>) : RecyclerView.Adapter<MovieAdapter.
         fun bind(movie: Movie) {
             this.movie = movie
 
-            val imageView: TextView = view.findViewById(R.id.image)
+            val imageView: ImageView = view.findViewById(R.id.image)
             val titleView: TextView = view.findViewById(R.id.title)
             val ratingView: TextView = view.findViewById(R.id.rating)
             val directorNameView: TextView = view.findViewById(R.id.directorName)
 
-            imageView.text = movie.image
+            imageView.setImageResource(movie.image)
             titleView.text = movie.title
             ratingView.text = movie.rating
             directorNameView.text = movie.directorName
